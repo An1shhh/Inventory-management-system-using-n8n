@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventory AI Agent</title>
+  <style>
+    body{
+      font-family: Arial;
+      padding:40px;
+      text-align:center;
+    }
+
+    iframe{
+      width:100%;
+      height:700px;
+      border:none;
+      border-radius:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Inventory Management AI Agent</h1>
+
+<iframe src="https://anishkhajuria12.app.n8n.cloud/webhook/334c4245-83ed-4ed5-a372-a7b5c9d92881/chat"></iframe>
+
+</body>
+</html>
